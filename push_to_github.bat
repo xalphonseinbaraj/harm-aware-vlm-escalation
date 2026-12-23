@@ -7,7 +7,7 @@ git config --global user.email >NUL 2>&1 || git config --global user.email "xalp
 git config --global --add safe.directory E:/polyp_llm_seg/github_release
 git init
 git add .
-git commit -m "Code, gates and result logs for the BSPC revision"
+git commit -m "Add published reference and DOI (BSPC 133, 112113)"
 git branch -M main
 git remote remove origin >NUL 2>&1
 git remote add origin https://github.com/xalphonseinbaraj/harm-aware-vlm-escalation.git

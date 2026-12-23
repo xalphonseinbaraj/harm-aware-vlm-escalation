@@ -2,8 +2,9 @@
 
 Code, trained gates and per-image result logs for the paper
 
-> A. I. Xavier, *When to Ask for Help: Confidence-Gated Escalation to Vision-Language and Segmentation Foundation Models for
-> Polyp Segmentation*, Biomedical Signal Processing and Control (under revision, manuscript BSPC-D-26-16498).
+> A. I. Xavier, When to ask for help: Confidence-gated escalation to vision-language and segmentation foundation models for
+> polyp segmentation, *Biomedical Signal Processing and Control* 133 (2027) 112113.
+> https://doi.org/10.1016/j.bspc.2026.112113
 
 ## Idea
 
@@ -128,4 +129,20 @@ of use; none of them is redistributed here.
 
 ## Citation
 
-Citation details will be added on publication.
+If you use this code, the gates or the result logs, please cite:
+
+A. I. Xavier, When to ask for help: Confidence-gated escalation to vision-language and segmentation foundation models for
+polyp segmentation, *Biomedical Signal Processing and Control* 133 (2027) 112113.
+https://doi.org/10.1016/j.bspc.2026.112113
+
+```bibtex
+@article{Xavier2027WhenToAsk,
+  author  = {Xavier, Alphonse Inbaraj},
+  title   = {When to ask for help: Confidence-gated escalation to vision-language and segmentation foundation models for polyp segmentation},
+  journal = {Biomedical Signal Processing and Control},
+  volume  = {133},
+  pages   = {112113},
+  year    = {2027},
+  doi     = {10.1016/j.bspc.2026.112113}
+}
+```
